@@ -7,6 +7,7 @@ Please enable the CLI/API in GUI :
 Setup -> Administrator setting -> CLI/API Configuration
 <br>
 
+
 EXAMPLES:
 
 <br>1. Graceful cluster stop and shutdown using default password and port
